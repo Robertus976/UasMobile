@@ -5,6 +5,7 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import retrofit2.http.*
 
+
 interface ApiService {
     // 1. GET ALL EVENTS
     @GET("api.php")
