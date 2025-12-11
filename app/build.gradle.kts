@@ -4,10 +4,10 @@ plugins {
 }
 
 android {
-    namespace = "com.example.eventmanager"
+    namespace = "com.example.uasmobile"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.example.eventmanager"
+        applicationId = "com.example.uasmobile"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

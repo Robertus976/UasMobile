@@ -11,21 +11,18 @@ data class Event(
     val status: String
 )
 
-// Response List (Tetap)
 data class EventListResponse(
     val status: Int,
     val message: String,
-    val data: List<com.example.eventmanager.Event>?
+    val data: List<com.example.uasmobile.Event>?
 )
 
-// Response Single (Tetap)
 data class SingleEventResponse(
     val status: Int,
     val message: String,
-    val data: com.example.eventmanager.Event?
+    val data: com.example.uasmobile.Event?
 )
 
-// --- BARU: Model Statistik ---
 data class StatsData(
     val total: String,
     val upcoming: String,

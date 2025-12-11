@@ -32,17 +32,18 @@ class EventAdapter(
         holder.tvLocation.text = event.location
         holder.tvStatus.text = event.status.uppercase()
 
-        // Dynamic Color Badge
+        // Dynamic Color Badge berdasarkan status
         val (bgColor, textColor) = when (event.status.lowercase()) {
-            "upcoming" -> "#bee3f8" to "#2c5282"
-            "ongoing" -> "#c6f6d5" to "#22543d"
-            "completed" -> "#e2e8f0" to "#2d3748"
-            else -> "#fed7d7" to "#742a2a" // cancelled
+            "upcoming" -> "#bee3f8" to "#2c5282"  // Biru muda
+            "ongoing" -> "#c6f6d5" to "#22543d"   // Hijau muda
+            "completed" -> "#e2e8f0" to "#2d3748" // Abu-abu
+            else -> "#fed7d7" to "#742a2a"        // Merah muda (cancelled)
         }
 
         holder.tvStatus.background.setTint(Color.parseColor(bgColor))
         holder.tvStatus.setTextColor(Color.parseColor(textColor))
 
+        // Click Listeners
         holder.itemView.setOnClickListener { onEventClick(event) }
         holder.itemView.setOnLongClickListener {
             onEventLongClick(event)
